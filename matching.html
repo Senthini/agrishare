@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farmer Matching - AgriShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>🌾 AgriShare</h2>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <section class="registration">
+
+        <h1>🚜 Find Farmer Matches</h1>
+
+        <p>Find farmers travelling to the same market.</p>
+
+        <form id="matchForm">
+
+            <label>Your Destination Market</label>
+            <input type="text" id="market"
+            placeholder="Enter market name" required>
+
+            <button type="submit">Find Matches</button>
+
+        </form>
+
+        <div id="result"></div>
+
+    </section>
+
+    <script src="matching.js"></script>
+
+</body>
+</html>

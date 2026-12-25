@@ -1,0 +1,52 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farmer Registration - AgriShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>🌾 AgriShare</h2>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <section class="registration">
+
+        <h1>Farmer Registration</h1>
+        <p>Join AgriShare and share transportation!</p>
+
+        <form id="farmerForm">
+
+            <label>Farmer Name</label>
+            <input type="text" id="name" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="phone"
+            pattern="[0-9]{10}" required>
+
+            <label>Village / Location</label>
+            <input type="text" id="location" required>
+
+            <label>Crop Details</label>
+            <input type="text" id="crop" required>
+
+            <label>Quantity (in kg)</label>
+            <input type="number" id="quantity" min="1" required>
+
+            <label>Destination Market</label>
+            <input type="text" id="market" required>
+
+            <button type="submit">Register Now</button>
+
+        </form>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
